@@ -5,14 +5,21 @@ class Termostato:
 
     @property
     def ftemperatura(self):
-        return f"{self.__temperatura}ºC"
+        print(f"{self.__temperatura}ºC")
 
 
     @ftemperatura.setter
     def temperatura(self, valor):
-        if valor < 16 in valor == 16 and valor > 30 in valor == 30:
-            self.__temperatura = valor
-            print("temperatura alterada!")
+        if not (valor * 2).is_integer():
+            print, self.__temperatura
+            raise ValueError(f"A temperatura de {valor}ºC é inválida.")
+        elif valor < 16:
+            self.__temperatura = 16
+        elif valor > 30:
+            self.__temperatura = 30
         else:
-             print("Não pode alterar o valor da temperatura")
-        
+            self.__temperatura = valor
+
+
+    
+            
