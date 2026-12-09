@@ -3,7 +3,7 @@ from Termostato import *
 
 def main():
     tem = Termostato()
-    tem.temperatura = 16.7
+    tem.temperatura = 31
     tem.ftemperatura
 
 
