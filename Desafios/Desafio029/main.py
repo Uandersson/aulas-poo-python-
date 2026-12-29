@@ -4,6 +4,8 @@ def main():
     m = Diario("gtfjf")
 
     m.escrever("Eu amo carros")
+    m.escrever("Carros bonitos")
+    m.escrever("Bugatti")
 
     m.ler("gtfjf")
 
