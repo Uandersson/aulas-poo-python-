@@ -3,8 +3,11 @@ from Termostato import *
 
 def main():
     tem = Termostato()
-    tem.temperatura = 31
-    tem.ftemperatura
+    try:
+        tem.temperatura = 23.6
+        tem.ftemperatura
+    except Exception as e:
+        print(f"Houve um problema: {e}")
 
 
 if __name__ == "__main__":
